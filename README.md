@@ -89,6 +89,8 @@ print(result["total"])        # 129.88
 | ![JavaScript](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) | [extract_check.js](extract_check.js) | fetch + form-data |
 | ![cURL](https://img.shields.io/badge/cURL-073551?style=flat-square&logo=curl&logoColor=white) | [extract_check.sh](extract_check.sh) | curl |
 | ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) | [extract_check.php](extract_check.php) | Guzzle |
+| ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) | [extract_check.go](extract_check.go) | net/http |
+| ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) | [extract_check.java](extract_check.java) | OkHttp |
 
 Every example supports both **local file upload** and **URL-based submission**, plus optional webhook callbacks.
 
