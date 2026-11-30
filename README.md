@@ -91,6 +91,8 @@ print(result["total"])        # 129.88
 | ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) | [extract_check.php](extract_check.php) | Guzzle |
 | ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) | [extract_check.go](extract_check.go) | net/http |
 | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) | [extract_check.java](extract_check.java) | OkHttp |
+| ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white) | [extract_check.cs](extract_check.cs) | HttpClient (.NET 6+) |
+| ![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white) | [extract_check.rb](extract_check.rb) | Net::HTTP |
 
 Every example supports both **local file upload** and **URL-based submission**, plus optional webhook callbacks.
 
